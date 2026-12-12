@@ -2,11 +2,11 @@
 
 export const site = {
   name: 'Jay Malhotra',
-  role: 'AI/ML engineer',
-  line: 'I build AI products end to end, from the model to the app people use.',
+  role: 'AI/ML engineer and technology consultant',
+  line: 'I build AI products end to end, from the business case to the app people use.',
   status: 'Open to internships and full-time roles in Toronto or remote in Canada.',
   description:
-    'Jay Malhotra is an AI/ML engineer who builds AI products end to end. Open to internships and full-time roles in Toronto or remote in Canada.',
+    'Jay Malhotra is an AI/ML engineer and technology consultant who builds AI products end to end, from the business case to the app. Open to internships and full-time roles in Toronto or remote in Canada.',
   email: 'jaymalhotra106@gmail.com',
   github: 'https://github.com/JustJay7',
   linkedin: 'https://www.linkedin.com/in/jay-malhotraa/',
